@@ -1,0 +1,48 @@
+{
+  "note": "Every name, price, phone number and address in this file is invented for the demo.",
+  "currency": "USD",
+  "clinic_info": {
+    "location": "12 Example Street, second floor, Sample City.",
+    "location_ar": "شارع المثال 12، الطابق الثاني، المدينة التجريبية.",
+    "working_hours": "Saturday to Thursday 09:00 to 17:00. Closed on Friday.",
+    "working_hours_ar": "من السبت إلى الخميس من 9 صباحاً حتى 5 مساءً. يوم الجمعة عطلة.",
+    "phone": "+1-555-010-0100",
+    "insurance": ["Demo Health", "Sample Care"],
+    "insurance_ar": ["ديمو هيلث", "سامبل كير"]
+  },
+  "doctors": [
+    {"name": "Dr. Rami Haddad", "name_ar": "د. رامي حداد", "specialization": "Orthodontics", "specialization_ar": "تقويم الأسنان",
+     "bio": "Handles braces and clear aligners.", "bio_ar": "مسؤول عن التقويم المعدني والشفاف."},
+    {"name": "Dr. Lina Saleh", "name_ar": "د. لينا صالح", "specialization": "General Dentistry", "specialization_ar": "طب الأسنان العام",
+     "bio": "Check-ups, fillings and cleaning.", "bio_ar": "الفحوصات والحشوات والتنظيف."},
+    {"name": "Dr. Tareq Mansour", "name_ar": "د. طارق منصور", "specialization": "Oral Surgery", "specialization_ar": "جراحة الفم",
+     "bio": "Extractions and implants.", "bio_ar": "خلع الأسنان والزراعة."},
+    {"name": "Dr. Dana Khoury", "name_ar": "د. دانا خوري", "specialization": "Cosmetic Dentistry", "specialization_ar": "تجميل الأسنان",
+     "bio": "Whitening and veneers.", "bio_ar": "التبييض والقشور التجميلية."}
+  ],
+  "services": [
+    {"name": "Check-up", "name_ar": "الفحص الدوري", "price": 20, "duration_minutes": 20,
+     "description": "Exam and treatment plan.", "description_ar": "فحص ووضع خطة علاج."},
+    {"name": "Teeth cleaning", "name_ar": "تنظيف الأسنان", "price": 35, "duration_minutes": 30,
+     "description": "Scaling and polishing.", "description_ar": "إزالة الجير وتلميع الأسنان."},
+    {"name": "Filling", "name_ar": "حشوة الأسنان", "price": 45, "duration_minutes": 30,
+     "description": "Tooth coloured filling, per tooth.", "description_ar": "حشوة بلون السن، السعر للسن الواحد."},
+    {"name": "Teeth whitening", "name_ar": "تبييض الأسنان", "price": 150, "duration_minutes": 60,
+     "description": "In-clinic whitening session.", "description_ar": "جلسة تبييض داخل العيادة."},
+    {"name": "Dental implant", "name_ar": "زراعة الأسنان", "price": 600, "duration_minutes": 90,
+     "description": "One implant, crown not included.", "description_ar": "زرعة واحدة، لا يشمل التاج."},
+    {"name": "Braces", "name_ar": "تقويم الأسنان المعدني", "price": 900, "duration_minutes": 45,
+     "description": "Full treatment, paid in instalments.", "description_ar": "العلاج كامل ويمكن دفعه على أقساط."}
+  ],
+  "faq": [
+    {"question": "Do you treat children?", "question_ar": "هل تعالجون الأطفال؟",
+     "answer": "Yes, from age four with a parent present.", "answer_ar": "نعم، من عمر أربع سنوات بوجود أحد الوالدين."},
+    {"question": "How do I cancel an appointment?", "question_ar": "كيف ألغي الموعد؟",
+     "answer": "Call the clinic at least one day before.", "answer_ar": "اتصل بالعيادة قبل يوم على الأقل."},
+    {"question": "What payment methods do you accept?", "question_ar": "ما هي طرق الدفع؟",
+     "answer": "Cash and bank cards.", "answer_ar": "نقداً أو بالبطاقة البنكية."},
+    {"question": "What should I do for a dental emergency?", "question_ar": "ماذا أفعل في الحالات الطارئة؟",
+     "answer": "Call the clinic. For heavy bleeding or swelling, go to the nearest emergency room.",
+     "answer_ar": "اتصل بالعيادة. في حال النزيف الشديد أو التورم توجه لأقرب طوارئ."}
+  ]
+}
